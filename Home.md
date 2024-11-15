@@ -9,7 +9,8 @@ No setup required. You'll need to obtain your Discord Server's Guild ID. **You c
 # Functions
 ### GMDiscordCard(guildId, callback);
 Requests a Guild Information from Discord. This information includes: Server ID and Name, Invitation Link and Online Presence. The callback function is loaded with a struct that has the requested data. 
-```GMDiscordCard("PUT_YOUR_GUILD_ID_HERE", function(status, data) {
+```
+GMDiscordCard("PUT_YOUR_GUILD_ID_HERE", function(status, data) {
 	
 	switch(status) {
 		
