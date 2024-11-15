@@ -11,7 +11,13 @@ No setup required. You'll need to obtain your Discord Server's Guild ID. **You c
 Requests a Guild Information from Discord. This information includes: Server ID and Name, Invitation Link and Online Presence. The callback function is loaded with a struct that has the requested data. 
 ```
 GMDiscordCard("PUT_YOUR_GUILD_ID_HERE", function(status, data) {
-	
+	// If the case is DiscordCardStatus.Ready > Then the data struct will have the following properties
+        // ServerID(string), ServerName(string), ServerInstantInvite(String/URL), ServerPresenceMemberCount(real)
+
+        // If the case is DiscordCardStatus.Error > Then the data struct will have the following properties
+        // Error(String)
+
+
 	switch(status) {
 		
 		case DiscordCardStatus.Loading:
